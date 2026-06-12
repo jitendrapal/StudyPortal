@@ -244,8 +244,10 @@
 .page-enter { animation: fadeInUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
 
 /* ===== Mobile sidebar drawer ===== */
-.sidebar-closed { transform: translateX(-100%); }
-.sidebar-open { transform: translateX(0) !important; }
+@media (max-width: 767px) {
+  .sidebar-closed { transform: translateX(-100%); }
+  .sidebar-open { transform: translateX(0) !important; }
+}
 
 /* ===== Mobile bottom nav ===== */
 .mobile-nav-item { color: #6d7a77; }
